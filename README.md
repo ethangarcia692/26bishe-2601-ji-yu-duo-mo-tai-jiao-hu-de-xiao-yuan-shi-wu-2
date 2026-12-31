@@ -27,31 +27,21 @@
 
 | 界面截图 01 | 界面截图 02 | 界面截图 03 |
 | :---: | :---: | :---: |
-| ![界面截图 01](screenshots/01.png) | ![界面截图 02](screenshots/02.png) | ![界面截图 03](screenshots/03.png) |
+| ![界面截图 01](https://img20.360buyimg.com/openfeedback/jfs/t1/612077/6/6582/49257/6b36040cF9c60eec0/00155a03af7f1d16.jpg) | ![界面截图 02](https://img20.360buyimg.com/openfeedback/jfs/t1/627901/4/297/39738/6b36040dF1fb2d755/00151922cdede19b.jpg) | ![界面截图 03](https://img20.360buyimg.com/openfeedback/jfs/t1/608851/4/9492/33574/6b36040dFbcdf18e0/00155682b6654149.jpg) |
 
 | 界面截图 04 | 界面截图 05 | 界面截图 06 |
 | :---: | :---: | :---: |
-| ![界面截图 04](screenshots/04.png) | ![界面截图 05](screenshots/05.png) | ![界面截图 06](screenshots/06.png) |
+| ![界面截图 04](https://img20.360buyimg.com/openfeedback/jfs/t1/629154/17/254/85719/6b36040eFee5a30fb/001549734c784ac7.jpg) | ![界面截图 05](https://img20.360buyimg.com/openfeedback/jfs/t1/612827/20/8274/15514/6b360410F76a384bf/00155a02d01dbcca.jpg) | ![界面截图 06](https://img20.360buyimg.com/openfeedback/jfs/t1/630028/25/76/17425/6b360411Fa1d75809/00154e334dd7b4a6.jpg) |
 
 | 界面截图 07 | 界面截图 08 | 界面截图 09 |
 | :---: | :---: | :---: |
-| ![界面截图 07](screenshots/07.png) | ![界面截图 08](screenshots/08.png) | ![界面截图 09](screenshots/09.png) |
+| ![界面截图 07](https://img20.360buyimg.com/openfeedback/jfs/t1/606822/13/11812/83107/6b360412Ff96d2c53/00155662c9e0d163.jpg) | ![界面截图 08](https://img20.360buyimg.com/openfeedback/jfs/t1/613397/26/7326/18790/6b360413Fa4972171/001510e1e231380d.jpg) | ![界面截图 09](https://img20.360buyimg.com/openfeedback/jfs/t1/628099/6/270/29958/6b360414Fdbd51953/001552f2cf70405f.jpg) |
 
 ## 目录结构
 
 ```text
-26bishe-2601-ji-yu-duo-mo-tai-jiao-hu-de-xiao-yuan-shi-wu/
-├── README.md                # 项目说明文档
-└── screenshots/             # 系统运行截图（9 张）
-    ├── 01.png               # 界面截图 01
-    ├── 02.png               # 界面截图 02
-    ├── 03.png               # 界面截图 03
-    ├── 04.png               # 界面截图 04
-    ├── 05.png               # 界面截图 05
-    ├── 06.png               # 界面截图 06
-    ├── 07.png               # 界面截图 07
-    ├── 08.png               # 界面截图 08
-    └── 09.png               # 界面截图 09
+26bishe-2601-ji-yu-duo-mo-tai-jiao-hu-de-xiao-yuan-shi-wu-2/
+└── README.md                # 项目说明文档（界面截图由京东图床托管）
 ```
 
 ## 联系与咨询
